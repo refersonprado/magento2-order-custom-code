@@ -2,7 +2,7 @@
 
 ![PHP](https://img.shields.io/badge/PHP-%5E8.1-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Magento 2](https://img.shields.io/badge/Magento%202-Module-EE672F?style=flat-square&logo=magento&logoColor=white)
-![License](https://img.shields.io/badge/License-OSL--3.0-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 Módulo para **Magento 2** que gera automaticamente um código identificador personalizado (`custom_code`) para cada pedido realizado na loja. O valor é persistido na tabela `sales_order` e disponibilizado no **frontend**, no **painel administrativo** e via **API**.
 
@@ -99,4 +99,4 @@ WHERE
 
 ## Licença
 
-Distribuído sob a licença **OSL-3.0** (conforme declarado em [`composer.json`](composer.json)).
+Distribuído sob a licença **MIT** (conforme declarado em [`composer.json`](composer.json)).
