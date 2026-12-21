@@ -29,7 +29,7 @@ Módulo para **Magento 2** que gera automaticamente um código identificador per
 1. Adicione o pacote ao projeto (com o repositório configurado no seu `composer.json`):
 
 ```bash
-composer require refersonprado/order-custom-code
+composer require refersonprado/magento2-order-custom-code
 ```
 
 2. Atualize os módulos:
