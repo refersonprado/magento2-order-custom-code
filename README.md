@@ -99,4 +99,4 @@ WHERE
 
 ## Licença
 
-Distribuído sob a licença **MIT** (conforme declarado em [`composer.json`](composer.json)).
+Distribuído sob a licença **MIT** — veja o arquivo [`LICENSE`](LICENSE) para mais detalhes.
