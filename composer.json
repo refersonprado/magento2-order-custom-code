@@ -1,6 +1,6 @@
 {
     "name": "refersonprado/magento2-order-custom-code",
-    "description": "Certisign Order Custom Code",
+    "description": "Magento 2 module to generate custom order codes",
     "type": "magento2-module",
     "license": "MIT",
     "authors": [
@@ -19,7 +19,7 @@
             "registration.php"
         ],
         "psr-4": {
-            "Certisign\\OrderCustomCode\\": ""
+            "RefersonPrado\\OrderCustomCode\\": ""
         }
     }
 }

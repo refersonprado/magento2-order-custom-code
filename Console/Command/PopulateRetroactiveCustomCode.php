@@ -7,14 +7,14 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Console\Command;
+namespace RefersonPrado\OrderCustomCode\Console\Command;
 
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Magento\Framework\App\ResourceConnection;
-use Certisign\OrderCustomCode\Api\ConfigInterface;
-use Certisign\OrderCustomCode\Model\CodeGenerator;
+use RefersonPrado\OrderCustomCode\Api\ConfigInterface;
+use RefersonPrado\OrderCustomCode\Model\CodeGenerator;
 use Magento\Framework\App\State;
 use Magento\Framework\App\Area;
 
@@ -41,7 +41,7 @@ class PopulateRetroactiveCustomCode extends Command
 
     protected function configure(): void
     {
-        $this->setName('certisign:order:populate-custom-code')
+        $this->setName('refersonprado:order:populate-custom-code')
             ->setDescription('Fill in the custom_code field for bulk old orders.');
     }
 

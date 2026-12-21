@@ -40,12 +40,12 @@ bin/magento setup:upgrade
 
 ### Manual (`app/code`)
 
-1. Crie a estrutura de diretórios `app/code/Certisign/OrderCustomCode`.
+1. Crie a estrutura de diretórios `app/code/RefersonPrado/OrderCustomCode`.
 2. Copie todos os arquivos do módulo para esse diretório.
 3. Habilite e recompile o Magento:
 
 ```bash
-bin/magento module:enable Certisign_OrderCustomCode
+bin/magento module:enable RefersonPrado_OrderCustomCode
 bin/magento setup:upgrade
 bin/magento setup:di:compile
 bin/magento setup:static-content:deploy
@@ -53,7 +53,7 @@ bin/magento setup:static-content:deploy
 
 ## Configuração
 
-1. No painel Admin, acesse **Lojas → Configuração → Certisign → Order Custom Code**.
+1. No painel Admin, acesse **Lojas → Configuração → Referson Prado → Order Custom Code**.
 2. **Enable:** ativa ou desativa a geração automática do código.
 3. **Prefix:** define o prefixo desejado (ex.: `VAL`).
 
@@ -62,7 +62,7 @@ bin/magento setup:static-content:deploy
 Para gerar códigos para pedidos criados antes da instalação do módulo:
 
 ```bash
-bin/magento certisign:order:populate-custom-code
+bin/magento refersonprado:order:populate-custom-code
 ```
 
 ## Consultas SQL úteis

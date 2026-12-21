@@ -5,7 +5,7 @@
   * @copyright   2026 Referson Prado
   */
 
-.certisign-custom-code {
+.order-custom-code {
     margin: 16px 0;
     padding: 12px 16px;
     border: 1px solid #dcdcdc;
@@ -16,13 +16,13 @@
     width: fit-content;
 }
 
-.certisign-custom-code p {
+.order-custom-code p {
     font-weight: 600;
     margin: 0;
 }
 
 @media (max-width: 767px) {
-    .certisign-custom-code {
+    .order-custom-code {
         padding: 8px;
     }
 }

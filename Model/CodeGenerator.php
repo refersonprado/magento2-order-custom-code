@@ -7,9 +7,9 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Model;
+namespace RefersonPrado\OrderCustomCode\Model;
 
-use Certisign\OrderCustomCode\Api\ConfigInterface;
+use RefersonPrado\OrderCustomCode\Api\ConfigInterface;
 use DateTimeImmutable;
 
 class CodeGenerator

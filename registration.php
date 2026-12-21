@@ -11,6 +11,6 @@ use Magento\Framework\Component\ComponentRegistrar;
 
 ComponentRegistrar::register(
     ComponentRegistrar::MODULE,
-    'Certisign_OrderCustomCode',
+    'RefersonPrado_OrderCustomCode',
     __DIR__
 );

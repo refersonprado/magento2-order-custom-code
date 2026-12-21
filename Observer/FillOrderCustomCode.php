@@ -7,13 +7,13 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Observer;
+namespace RefersonPrado\OrderCustomCode\Observer;
 
 use Magento\Framework\Event\Observer;
 use Magento\Framework\Event\ObserverInterface;
 use Magento\Sales\Api\Data\OrderInterface;
-use Certisign\OrderCustomCode\Api\ConfigInterface;
-use Certisign\OrderCustomCode\Model\CodeGenerator;
+use RefersonPrado\OrderCustomCode\Api\ConfigInterface;
+use RefersonPrado\OrderCustomCode\Model\CodeGenerator;
 use Psr\Log\LoggerInterface;
 
 class FillOrderCustomCode implements ObserverInterface
@@ -66,7 +66,7 @@ class FillOrderCustomCode implements ObserverInterface
             $order->setData(ConfigInterface::CUSTOM_CODE_FIELD, $identifier);
 
         } catch (\Throwable $e) {
-            $this->logger->critical('Certisign_OrderCustomCode Error: ' . $e->getMessage(), [
+            $this->logger->critical('RefersonPrado_OrderCustomCode Error: ' . $e->getMessage(), [
                 'exception' => $e,
                 'order_id' => $observer->getEvent()->getOrder()?->getIncrementId()
             ]);

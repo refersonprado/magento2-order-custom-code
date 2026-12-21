@@ -7,11 +7,11 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Model;
+namespace RefersonPrado\OrderCustomCode\Model;
 
 use Magento\Sales\Api\Data\OrderExtensionFactory;
 use Magento\Sales\Api\Data\OrderInterface;
-use Certisign\OrderCustomCode\Api\ConfigInterface;
+use RefersonPrado\OrderCustomCode\Api\ConfigInterface;
 
 class CustomCodeApi
 {
@@ -40,7 +40,7 @@ class CustomCodeApi
 
         $customCode = (string)$order->getData(ConfigInterface::CUSTOM_CODE_FIELD);
 
-        $extensionAttributes->setCertisignCustomCode($customCode);
+        $extensionAttributes->setOrderCustomCode($customCode);
         $order->setExtensionAttributes($extensionAttributes);
 
         return $order;

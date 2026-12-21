@@ -7,13 +7,13 @@
  */
 
 /** @var \Magento\Framework\Escaper $escaper*/
-/** @var \Certisign\OrderCustomCode\Block\Success\CustomCode $block */
+/** @var \RefersonPrado\OrderCustomCode\Block\Success\CustomCode $block */
 
 $customCode = $block->getCustomCode();
 ?>
 
 <?php if ($customCode !== ''): ?>
-    <div class="certisign-custom-code">
+    <div class="order-custom-code">
         <p><?= $escaper->escapeHtml(__('Custom Code:')) ?></p>
         <span><?= $escaper->escapeHtml($customCode) ?></span>
     </div>

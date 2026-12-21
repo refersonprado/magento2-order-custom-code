@@ -7,12 +7,12 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Api;
+namespace RefersonPrado\OrderCustomCode\Api;
 
 interface ConfigInterface
 {
-    public const XML_PATH_ENABLED = 'certisign_order_custom_code/general/enabled';
-    public const XML_PATH_PREFIX = 'certisign_order_custom_code/general/prefix';
+    public const XML_PATH_ENABLED = 'refersonprado_order_custom_code/general/enabled';
+    public const XML_PATH_PREFIX = 'refersonprado_order_custom_code/general/prefix';
     public const CUSTOM_CODE_FIELD = 'custom_code';
 
     /**

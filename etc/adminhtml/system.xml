@@ -9,14 +9,14 @@
 <config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
     <system>
-        <tab id="certisign" translate="label" sortOrder="0">
-            <label>Certisign</label>
+        <tab id="refersonprado" translate="label" sortOrder="0">
+            <label>Referson Prado</label>
         </tab>
 
-        <section id="certisign_order_custom_code" translate="label" sortOrder="900" showInDefault="1" showInWebsite="1" showInStore="1">
+        <section id="refersonprado_order_custom_code" translate="label" sortOrder="900" showInDefault="1" showInWebsite="1" showInStore="1">
             <label>Order Custom Code</label>
-            <tab>certisign</tab>
-            <resource>Certisign_OrderCustomCode::config</resource>
+            <tab>refersonprado</tab>
+            <resource>RefersonPrado_OrderCustomCode::config</resource>
 
             <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
                 <label>General</label>

@@ -7,12 +7,12 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Block\Adminhtml\Order\View;
+namespace RefersonPrado\OrderCustomCode\Block\Adminhtml\Order\View;
 
 use Magento\Backend\Block\Template;
 use Magento\Sales\Api\Data\OrderInterface;
 use Magento\Framework\Registry;
-use Certisign\OrderCustomCode\Api\ConfigInterface;
+use RefersonPrado\OrderCustomCode\Api\ConfigInterface;
 
 class CustomCode extends Template
 {

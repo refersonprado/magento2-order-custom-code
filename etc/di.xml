@@ -11,19 +11,19 @@
     <type name="Magento\Framework\Console\CommandListInterface">
         <arguments>
             <argument name="commands" xsi:type="array">
-                <item name="populate_custom_code" xsi:type="object">Certisign\OrderCustomCode\Console\Command\PopulateRetroactiveCustomCode</item>
+                <item name="populate_custom_code" xsi:type="object">RefersonPrado\OrderCustomCode\Console\Command\PopulateRetroactiveCustomCode</item>
             </argument>
         </arguments>
     </type>
 
-    <preference for="Certisign\OrderCustomCode\Api\ConfigInterface"
-                type="Certisign\OrderCustomCode\Model\Config"/>
+    <preference for="RefersonPrado\OrderCustomCode\Api\ConfigInterface"
+                type="RefersonPrado\OrderCustomCode\Model\Config"/>
 
     <type name="Magento\Sales\Api\OrderRepositoryInterface">
-        <plugin name="certisign_order_custom_code_extension_attribute_get"
-                type="Certisign\OrderCustomCode\Plugin\Magento\Sales\Api\OrderRepositoryPluginGet"/>
+        <plugin name="refersonprado_order_custom_code_extension_attribute_get"
+                type="RefersonPrado\OrderCustomCode\Plugin\Magento\Sales\Api\OrderRepositoryPluginGet"/>
 
-        <plugin name="certisign_order_custom_code_extension_attribute_get_list"
-                type="Certisign\OrderCustomCode\Plugin\Magento\Sales\Api\OrderRepositoryPluginGetList"/>
+        <plugin name="refersonprado_order_custom_code_extension_attribute_get_list"
+                type="RefersonPrado\OrderCustomCode\Plugin\Magento\Sales\Api\OrderRepositoryPluginGetList"/>
     </type>
 </config>

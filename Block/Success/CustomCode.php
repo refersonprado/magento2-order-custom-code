@@ -7,7 +7,7 @@
  */
 declare(strict_types=1);
 
-namespace Certisign\OrderCustomCode\Block\Success;
+namespace RefersonPrado\OrderCustomCode\Block\Success;
 
 use Magento\Framework\View\Element\Template;
 use Magento\Checkout\Model\Session as CheckoutSession;
